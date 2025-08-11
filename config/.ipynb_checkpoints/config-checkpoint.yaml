@@ -1,0 +1,9 @@
+
+
+paths:
+    input_dir: "/mnt/pixstor/joshitr-lab/amxfq/abiv/input"
+    tools:
+        snpeff: "/home/amxfq/data/tools/software/snpEff/snpEff.jar"
+        beagle: "/home/amxfq/data/tools/software/beagle.01Mar24.d36.jar"
+    annotation: "/home/amxfq/data/tools/software/snpEff/data/Wm82.a2.v1/soybase_genome_annotation_v2.0_12-14-2022.txt"
+    gff: "/home/amxfq/data/tools/software/snpEff/data/Wm82.a2.v1/genes.gff"

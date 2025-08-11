@@ -1,0 +1,20 @@
+
+# config/config.yaml
+paths:
+  input_dir: "/project/bilyeu_soybean_genomic_merge/anserm/projects/SGT_backup/data/output"
+  outputs:
+    gene_ids: "output/gene_ids"
+    subset:   "output/subset"
+    imputed:  "output/imputed"
+    snpeff:   "output/snpeff"
+    key:      "output/key"
+tools:
+  snpeff: "/project/bilyeu_soybean_genomic_merge/anserm/tools/snpEff/snpEff.jar"
+  beagle: "/project/bilyeu_soybean_genomic_merge/anserm/tools/beagle.06Aug24.a91.jar"
+annotation: "/project/bilyeu_soybean_genomic_merge/anserm/projects/SGE_Git/reference/Wm82.a2.v1/soybase_genome_annotation_v2.0_12-14-2022.txt"
+gff:        "/project/bilyeu_soybean_genomic_merge/anserm/projects/SGE_Git/reference/Wm82.a2.v1/genes.gff"
+
+# centralize your file‐name convention:
+prefix:     "Soy2939"
+input_suffix: "_nohets_dr_renamed_GTonly.vcf.gz"
+

@@ -1,0 +1,42 @@
+# Virtual environments
+
+env/
+
+.venv/
+
+
+
+# Snakemake logs & temp dirs
+
+.snakemake/
+
+logs/
+
+*.log
+
+
+
+# Python cache
+
+__pycache__/
+
+*.py[cod]
+
+
+
+# Other temp/output dirs
+
+tmp/
+
+output/
+
+results/
+
+
+
+# OS/system files
+
+.DS_Store
+
+Thumbs.db
+
