@@ -4,6 +4,13 @@
 
 ---
 
+## 🌾 Hosted Versions
+
+- 🔗 **Soybean Deployment (SoyKB):**  
+  Use this for querying the soybean 2912 WGRS dataset  
+  👉 [https://soykb.org/SoybeanGenomeExplorer/)
+
+
 ## Features
 
 ### 🔄 Snakemake Pipeline
